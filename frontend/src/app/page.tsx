@@ -141,7 +141,7 @@ export default function ChatPage() {
       <div className="flex flex-1 overflow-hidden">
         <Sidebar isOpen={isSidebarOpen} onNewChat={handleNewChat} />
 
-        <main className="flex-1 flex flex-col h-full overflow-hidden bg-slate-50/50 dark:bg-slate-950/50">
+        <main className="flex-1 flex flex-col h-full overflow-hidden bg-transparent">
           <MessageList
             messages={messages}
             isGenerating={isGenerating}

@@ -81,16 +81,16 @@ export const Composer: React.FC<ComposerProps> = ({
       onDragOver={handleDragOver}
       onDragLeave={handleDragLeave}
       onDrop={handleDrop}
-      className="p-4 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 relative"
+      className="p-4 bg-transparent border-t border-white/10 relative z-10"
     >
       {/* Full Surface Drag & Drop Overlay */}
       <AnimatePresence>
         {isDragging && (
           <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="absolute inset-0 bg-brand-600/90 text-white flex flex-col items-center justify-center gap-2 z-30 backdrop-blur-md border-2 border-dashed border-white m-2 rounded-xl"
+            initial={{ opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0.95 }}
+            className="absolute inset-0 bg-brand-600/85 text-white flex flex-col items-center justify-center gap-2 z-30 backdrop-blur-2xl border-2 border-dashed border-white/60 m-2 rounded-2xl shadow-2xl"
           >
             <UploadCloud className="w-10 h-10 animate-bounce" />
             <span className="text-base font-semibold">Drop files here for RAG Indexing</span>
@@ -105,15 +105,15 @@ export const Composer: React.FC<ComposerProps> = ({
             {attachments.map((file, idx) => (
               <div
                 key={idx}
-                className="flex items-center gap-2 px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-lg text-xs border border-slate-200 dark:border-slate-700"
+                className="flex items-center gap-2 px-3 py-1.5 glass-card rounded-xl text-xs border border-white/15 shadow-md"
               >
-                <FileText className="w-3.5 h-3.5 text-brand-500" />
-                <span className="max-w-[120px] truncate text-slate-700 dark:text-slate-300">
+                <FileText className="w-3.5 h-3.5 text-brand-400" />
+                <span className="max-w-[130px] truncate text-slate-200 font-medium">
                   {file.name}
                 </span>
                 <button
                   onClick={() => removeAttachment(idx)}
-                  className="p-0.5 hover:text-rose-500 transition-colors"
+                  className="p-0.5 hover:text-rose-400 transition-colors"
                 >
                   <X className="w-3 h-3" />
                 </button>
@@ -123,7 +123,7 @@ export const Composer: React.FC<ComposerProps> = ({
         )}
 
         {/* Input Bar */}
-        <div className="relative flex items-end gap-2 bg-slate-100 dark:bg-slate-800/90 border border-slate-300 dark:border-slate-700 rounded-2xl p-2 focus-within:border-brand-500 focus-within:ring-2 focus-within:ring-brand-500/20 transition-all shadow-inner">
+        <div className="relative flex items-end gap-2 glass-panel border border-white/15 dark:border-white/10 rounded-2xl p-2.5 shadow-[0_10px_40px_rgba(0,0,0,0.35)] focus-within:border-brand-500/60 focus-within:ring-2 focus-within:ring-brand-500/25 transition-all">
           <input
             ref={fileInputRef}
             type="file"
@@ -135,7 +135,7 @@ export const Composer: React.FC<ComposerProps> = ({
           <button
             type="button"
             onClick={() => fileInputRef.current?.click()}
-            className="p-2 text-slate-400 hover:text-brand-500 transition-colors rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700/50"
+            className="p-2 text-slate-400 hover:text-brand-400 transition-colors rounded-xl hover:bg-white/10"
             title="Attach file"
           >
             <Paperclip className="w-5 h-5" />
@@ -147,7 +147,7 @@ export const Composer: React.FC<ComposerProps> = ({
             value={input}
             onChange={handleTextareaChange}
             onKeyDown={handleKeyDown}
-            placeholder="Message GXOUS or paste documents..."
+            placeholder="Message GXOUS or paste documents for RAG..."
             className="flex-1 bg-transparent text-slate-800 dark:text-slate-100 text-sm placeholder-slate-400 resize-none outline-none py-1.5 px-1 max-h-44 overflow-y-auto"
           />
 
@@ -157,7 +157,7 @@ export const Composer: React.FC<ComposerProps> = ({
               <button
                 type="button"
                 onClick={onStopGeneration}
-                className="p-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white shadow-md transition-colors"
+                className="p-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white shadow-lg shadow-rose-600/30 transition-all border border-rose-400/30"
                 title="Stop generation"
               >
                 <Square className="w-4 h-4 fill-white" />
@@ -167,7 +167,7 @@ export const Composer: React.FC<ComposerProps> = ({
                 type="button"
                 onClick={handleSubmit}
                 disabled={!input.trim() && attachments.length === 0}
-                className="p-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 disabled:opacity-40 disabled:hover:bg-brand-600 text-white shadow-md transition-colors"
+                className="p-2.5 rounded-xl bg-gradient-to-r from-brand-600 via-indigo-600 to-purple-600 hover:from-brand-500 hover:to-purple-500 disabled:opacity-40 disabled:hover:from-brand-600 text-white shadow-lg shadow-brand-600/30 border border-white/20 transition-all"
                 title="Send message"
               >
                 <Send className="w-4 h-4" />
@@ -179,3 +179,4 @@ export const Composer: React.FC<ComposerProps> = ({
     </div>
   );
 };
+

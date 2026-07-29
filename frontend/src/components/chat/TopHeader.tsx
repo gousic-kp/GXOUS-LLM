@@ -24,11 +24,11 @@ export const TopHeader: React.FC<TopHeaderProps> = ({ onToggleSidebar, isSidebar
   } = useAppStore();
 
   return (
-    <header className="h-16 border-b border-slate-200 dark:border-slate-800 bg-white/70 dark:bg-slate-900/70 backdrop-blur-md px-6 flex items-center justify-between z-10 transition-colors">
+    <header className="h-16 glass-panel border-b border-white/10 dark:border-white/10 px-6 flex items-center justify-between z-10 transition-colors shadow-lg shadow-black/5">
       <div className="flex items-center gap-4">
         <button
           onClick={onToggleSidebar}
-          className="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+          className="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-white/20 dark:hover:bg-white/10 backdrop-blur-md transition-all border border-transparent hover:border-white/10"
           title="Toggle Sidebar"
         >
           <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -37,12 +37,14 @@ export const TopHeader: React.FC<TopHeaderProps> = ({ onToggleSidebar, isSidebar
         </button>
 
         <div className="flex items-center gap-2">
-          <Sparkles className="w-5 h-5 text-brand-500 animate-pulse-glow" />
-          <span className="font-bold text-lg tracking-tight bg-gradient-to-r from-brand-500 to-purple-500 bg-clip-text text-transparent">
+          <div className="p-1.5 rounded-lg bg-gradient-to-tr from-brand-500 to-purple-600 shadow-md shadow-brand-500/20">
+            <Sparkles className="w-4 h-4 text-white animate-pulse" />
+          </div>
+          <span className="font-extrabold text-xl tracking-tight bg-gradient-to-r from-brand-400 via-purple-400 to-pink-400 bg-clip-text text-transparent drop-shadow-sm">
             GXOUS
           </span>
-          <span className="text-xs px-2 py-0.5 rounded-full bg-brand-500/10 text-brand-600 dark:text-brand-400 font-mono font-medium">
-            v2.0
+          <span className="text-[10px] px-2 py-0.5 rounded-full bg-brand-500/15 border border-brand-500/30 text-brand-500 dark:text-brand-300 font-mono font-semibold tracking-wider">
+            PRO GLASS
           </span>
         </div>
 
@@ -51,30 +53,30 @@ export const TopHeader: React.FC<TopHeaderProps> = ({ onToggleSidebar, isSidebar
           <select
             value={selectedModel}
             onChange={(e) => setSelectedModel(e.target.value)}
-            className="appearance-none bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-sm font-medium py-1.5 pl-9 pr-8 rounded-lg border border-slate-300 dark:border-slate-700 hover:border-brand-500 dark:hover:border-brand-500 transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-brand-500/30"
+            className="appearance-none glass-input text-slate-800 dark:text-slate-100 text-xs font-semibold py-2 pl-9 pr-8 rounded-xl hover:border-brand-500/50 transition-all cursor-pointer focus:outline-none shadow-sm"
           >
             {availableModels.map((m) => (
-              <option key={m.id} value={m.id}>
+              <option key={m.id} value={m.id} className="bg-slate-900 text-slate-100 py-1">
                 {m.display_name} ({m.provider})
               </option>
             ))}
           </select>
-          <Cpu className="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
-          <ChevronDown className="w-4 h-4 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+          <Cpu className="w-3.5 h-3.5 text-brand-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+          <ChevronDown className="w-3.5 h-3.5 text-slate-400 absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
         </div>
       </div>
 
-      <div className="flex items-center gap-6">
+      <div className="flex items-center gap-4 sm:gap-6">
         {/* Live Token Counter */}
-        <div className="hidden sm:flex items-center gap-2 text-xs font-mono bg-slate-100 dark:bg-slate-800 px-3 py-1.5 rounded-full border border-slate-200 dark:border-slate-700">
+        <div className="hidden sm:flex items-center gap-2 text-xs font-mono glass-card px-3.5 py-1.5 rounded-full">
           <span className="text-slate-400">Tokens:</span>
-          <AnimatedCounter value={liveTokenCount.total} className="font-semibold text-brand-600 dark:text-brand-400" />
+          <AnimatedCounter value={liveTokenCount.total} className="font-bold text-brand-500 dark:text-brand-300" />
         </div>
 
         {/* Live WebSocket Status Indicator */}
-        <div className="flex items-center gap-2 px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/80">
+        <div className="flex items-center gap-2 px-3 py-1 rounded-full glass-card">
           <PulseDot status={wsStatus} size={7} />
-          <span className="text-xs font-medium capitalize text-slate-600 dark:text-slate-300">
+          <span className="text-xs font-semibold capitalize text-slate-600 dark:text-slate-300 tracking-wide">
             {wsStatus}
           </span>
         </div>
@@ -83,11 +85,11 @@ export const TopHeader: React.FC<TopHeaderProps> = ({ onToggleSidebar, isSidebar
         <ScaleSpring hoverScale={1.1} tapScale={0.9}>
           <button
             onClick={toggleTheme}
-            className="p-2 rounded-full text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+            className="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-white/20 dark:hover:bg-white/10 backdrop-blur-md border border-transparent hover:border-white/10 transition-all"
             title="Toggle Theme"
           >
             {theme === "dark" ? (
-              <Sun className="w-5 h-5 text-amber-400" />
+              <Sun className="w-5 h-5 text-amber-400 drop-shadow-[0_0_8px_rgba(251,191,36,0.5)]" />
             ) : (
               <Moon className="w-5 h-5 text-slate-700" />
             )}
@@ -97,3 +99,4 @@ export const TopHeader: React.FC<TopHeaderProps> = ({ onToggleSidebar, isSidebar
     </header>
   );
 };
+
