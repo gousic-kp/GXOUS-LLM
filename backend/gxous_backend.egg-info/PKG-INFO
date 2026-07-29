@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: gxous-backend
+Version: 1.0.0
+Summary: GXOUS AI Platform - FastAPI Backend Engine
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown

@@ -1,0 +1,651 @@
+id,category,question,answer
+1,World Geography,What is the capital of France?,Paris
+2,World Geography,What is the capital of Japan?,Tokyo
+3,World Geography,What is the capital of Australia?,Canberra
+4,World Geography,What is the capital of Canada?,Ottawa
+5,World Geography,What is the capital of Brazil?,Brasília
+6,World Geography,What is the capital of Egypt?,Cairo
+7,World Geography,What is the capital of Russia?,Moscow
+8,World Geography,What is the capital of Germany?,Berlin
+9,World Geography,What is the capital of Italy?,Rome
+10,World Geography,What is the capital of Spain?,Madrid
+11,World Geography,What is the capital of South Korea?,Seoul
+12,World Geography,What is the capital of Argentina?,Buenos Aires
+13,World Geography,What is the capital of South Africa (legislative)?,Cape Town
+14,World Geography,What is the capital of Turkey?,Ankara
+15,World Geography,What is the capital of Indonesia?,Jakarta
+16,World Geography,Which is the largest continent by area?,Asia
+17,World Geography,Which is the smallest continent?,Australia
+18,World Geography,Which is the longest river in the world?,The Nile
+19,World Geography,Which is the largest river by volume?,The Amazon
+20,World Geography,Which is the largest desert in the world (hot desert)?,The Sahara
+21,World Geography,Which is the largest cold desert?,Antarctica
+22,World Geography,Which is the tallest mountain in the world?,Mount Everest
+23,World Geography,In which country is Mount Everest located (border)?,Nepal and China (Tibet)
+24,World Geography,Which is the largest ocean?,Pacific Ocean
+25,World Geography,Which is the smallest ocean?,Arctic Ocean
+26,World Geography,Which is the largest country by area?,Russia
+27,World Geography,Which is the smallest country in the world?,Vatican City
+28,World Geography,Which is the most populous country in the world?,India
+29,World Geography,Which African country was formerly known as Abyssinia?,Ethiopia
+30,World Geography,Which country is known as the Land of the Rising Sun?,Japan
+31,World Geography,Which country is known as the Land of a Thousand Lakes?,Finland
+32,World Geography,What is the largest island in the world?,Greenland
+33,World Geography,Which strait separates Europe and Africa?,Strait of Gibraltar
+34,World Geography,Which canal connects the Mediterranean and Red Seas?,Suez Canal
+35,World Geography,Which canal connects the Atlantic and Pacific Oceans?,Panama Canal
+36,World Geography,Which is the driest place on Earth?,Atacama Desert (also cited: parts of Antarctica)
+37,World Geography,Which country has the most time zones?,France
+38,World Geography,Which is the largest lake in the world by area?,Caspian Sea
+39,World Geography,Which is the deepest point in the ocean?,Mariana Trench (Challenger Deep)
+40,World Geography,What is the capital of the United Kingdom?,London
+41,World Geography,What is the capital of the United States?,"Washington, D.C."
+42,World Geography,What is the capital of China?,Beijing
+43,World Geography,What is the capital of Mexico?,Mexico City
+44,World Geography,What is the capital of Kenya?,Nairobi
+45,World Geography,What is the capital of Nigeria?,Abuja
+46,World Geography,What is the capital of Sri Lanka (administrative)?,Sri Jayawardenepura Kotte
+47,World Geography,What is the capital of Nepal?,Kathmandu
+48,World Geography,What is the capital of Bangladesh?,Dhaka
+49,World Geography,What is the capital of Pakistan?,Islamabad
+50,World Geography,What mountain range separates Europe from Asia?,The Ural Mountains
+51,Physics,What is the SI unit of force?,Newton
+52,Physics,What is the SI unit of energy?,Joule
+53,Physics,What is the SI unit of power?,Watt
+54,Physics,Who proposed the theory of general relativity?,Albert Einstein
+55,Physics,What is the speed of light in a vacuum (approx.)?,"300,000 km/second"
+56,Physics,What is the value of acceleration due to gravity on Earth (approx.)?,9.8 m/s²
+57,Physics,Who discovered the law of gravitation?,Isaac Newton
+58,Physics,What is the SI unit of electric current?,Ampere
+59,Physics,What is the SI unit of temperature?,Kelvin
+60,Physics,Who developed the three laws of motion?,Isaac Newton
+61,Physics,What particle carries a negative charge?,Electron
+62,Physics,What particle carries a positive charge?,Proton
+63,Physics,What particle has no charge and is found in the nucleus?,Neutron
+64,Physics,What is the study of motion without regard to forces called?,Kinematics
+65,Physics,What law states that energy cannot be created or destroyed?,The Law of Conservation of Energy
+66,Physics,What is the unit of electrical resistance?,Ohm
+67,Physics,Who discovered the electron?,J.J. Thomson
+68,Physics,What is the phenomenon of light bending called?,Refraction
+69,Physics,What is the bouncing back of light called?,Reflection
+70,Physics,What is the study of sound called?,Acoustics
+71,Physics,What device converts mechanical energy into electrical energy?,Generator
+72,Physics,What device converts electrical energy into mechanical energy?,Motor
+73,Physics,What is the unit of frequency?,Hertz
+74,Physics,What is the process of splitting an atomic nucleus called?,Nuclear fission
+75,Physics,What is the process of combining atomic nuclei called?,Nuclear fusion
+76,Physics,Who formulated the uncertainty principle in quantum mechanics?,Werner Heisenberg
+77,Physics,What is the state of matter with no definite shape or volume?,Gas
+78,Physics,What force keeps planets in orbit around the Sun?,Gravity
+79,Physics,What is the SI unit of pressure?,Pascal
+80,Physics,What is absolute zero in Celsius?,-273.15°C
+81,Physics,Who is known as the father of modern physics?,Albert Einstein
+82,Physics,What is the term for the amount of matter in an object?,Mass
+83,Physics,What instrument is used to measure atmospheric pressure?,Barometer
+84,Physics,What instrument is used to measure temperature?,Thermometer
+85,Physics,What is the term for the bending of waves around obstacles?,Diffraction
+86,Physics,What is the unit used to measure radioactivity?,Becquerel
+87,Physics,What phenomenon makes the Sun appear red at sunset?,Scattering of light
+88,Physics,What is the study of heat and temperature called?,Thermodynamics
+89,Physics,What is the smallest unit of matter that retains an element's properties?,Atom
+90,Physics,Who discovered radioactivity?,Henri Becquerel
+91,Physics,Who discovered X-rays?,Wilhelm Röntgen
+92,Physics,What is the term for resistance to change in motion?,Inertia
+93,Physics,What is the unit of electric charge?,Coulomb
+94,Physics,What type of lens is used to correct short-sightedness?,Concave lens
+95,Physics,What type of lens is used to correct long-sightedness?,Convex lens
+96,Physics,What is energy stored due to position called?,Potential energy
+97,Physics,What is energy of motion called?,Kinetic energy
+98,Physics,What is the unit of magnetic flux?,Weber
+99,Physics,What is the term for the path followed by a projectile?,Trajectory
+100,Physics,Which scientist explained the photoelectric effect?,Albert Einstein
+101,Chemistry,What is the chemical symbol for gold?,Au
+102,Chemistry,What is the chemical symbol for silver?,Ag
+103,Chemistry,What is the chemical symbol for iron?,Fe
+104,Chemistry,What is the chemical symbol for sodium?,Na
+105,Chemistry,What is the chemical symbol for potassium?,K
+106,Chemistry,What is the chemical formula for water?,H2O
+107,Chemistry,What is the chemical formula for table salt?,NaCl
+108,Chemistry,What is the most abundant gas in Earth's atmosphere?,Nitrogen
+109,Chemistry,What gas do humans need to breathe to survive?,Oxygen
+110,Chemistry,What is the pH value of a neutral solution?,7
+111,Chemistry,What is the chemical symbol for carbon?,C
+112,Chemistry,What is the chemical symbol for hydrogen?,H
+113,Chemistry,What is the lightest element?,Hydrogen
+114,Chemistry,What is the most abundant element in the universe?,Hydrogen
+115,Chemistry,Who is known as the father of the periodic table?,Dmitri Mendeleev
+116,Chemistry,What is the chemical symbol for helium?,He
+117,Chemistry,What is the process of a solid turning directly into a gas called?,Sublimation
+118,Chemistry,What is the chemical name for rust?,Iron oxide
+119,Chemistry,What is the chemical symbol for calcium?,Ca
+120,Chemistry,What is the chemical symbol for copper?,Cu
+121,Chemistry,What is the chemical symbol for lead?,Pb
+122,Chemistry,What is the chemical symbol for zinc?,Zn
+123,Chemistry,What is the atomic number of hydrogen?,1
+124,Chemistry,What gas is released when metals react with acids?,Hydrogen
+125,Chemistry,What is the common name for sodium bicarbonate?,Baking soda
+126,Chemistry,What is the common name for sodium chloride?,Table salt
+127,Chemistry,What is the common name for acetic acid solution?,Vinegar
+128,Chemistry,What is the chemical formula for carbon dioxide?,CO2
+129,Chemistry,What type of bond involves sharing of electrons?,Covalent bond
+130,Chemistry,What type of bond involves transfer of electrons?,Ionic bond
+131,Chemistry,What are substances that speed up a reaction called?,Catalysts
+132,Chemistry,What is the smallest particle of an element retaining properties?,Atom
+133,Chemistry,What is a substance made of two or more elements chemically combined?,Compound
+134,Chemistry,What is the chemical symbol for nitrogen?,N
+135,Chemistry,What is the chemical symbol for oxygen?,O
+136,Chemistry,What are substances with a pH less than 7 called?,Acids
+137,Chemistry,What are substances with a pH greater than 7 called?,Bases
+138,Chemistry,What gas is commonly known as laughing gas?,Nitrous oxide
+139,Chemistry,What is the hardest naturally occurring substance?,Diamond
+140,Chemistry,What element does diamond consist of?,Carbon
+141,Chemistry,What is the chemical symbol for mercury?,Hg
+142,Chemistry,What is the chemical symbol for tin?,Sn
+143,Chemistry,What is the study of substances and their properties called?,Chemistry
+144,Chemistry,What is separating mixtures based on boiling points called?,Distillation
+145,Chemistry,What is a substance that cannot be broken down further chemically?,Element
+146,Chemistry,What is the chemical symbol for chlorine?,Cl
+147,Chemistry,What is Avogadro's number (approx.)?,6.022 × 10^23
+148,Chemistry,What is the process by which plants make food using sunlight called?,Photosynthesis
+149,Chemistry,What gas do plants release during photosynthesis?,Oxygen
+150,Chemistry,What is the gas used in balloons that makes them float?,Helium
+151,Biology,What is the powerhouse of the cell?,Mitochondria
+152,Biology,What is the basic unit of life?,Cell
+153,Biology,What is the process by which plants make their own food?,Photosynthesis
+154,Biology,What is the green pigment in plants called?,Chlorophyll
+155,Biology,How many chambers does the human heart have?,4
+156,Biology,What is the largest organ in the human body?,Skin
+157,Biology,How many bones are in the adult human body?,206
+158,Biology,What is the study of living organisms called?,Biology
+159,Biology,What carries oxygen in the blood?,Hemoglobin (in red blood cells)
+160,Biology,What is the human body's control center called?,Brain
+161,Biology,What is the study of heredity called?,Genetics
+162,Biology,Who is known as the father of genetics?,Gregor Mendel
+163,Biology,What is the basic unit of heredity called?,Gene
+164,Biology,What molecule carries genetic information?,DNA
+165,Biology,What is the process of cell division for growth called?,Mitosis
+166,Biology,What is the process of cell division for reproduction called?,Meiosis
+167,Biology,What is the study of plants called?,Botany
+168,Biology,What is the study of animals called?,Zoology
+169,Biology,What organ pumps blood through the body?,Heart
+170,Biology,What organ filters blood in the human body?,Kidney
+171,Biology,What is the largest bone in the human body?,Femur (thigh bone)
+172,Biology,What is the smallest bone in the human body?,Stapes (in the ear)
+173,Biology,How many pairs of chromosomes do humans have?,23
+174,Biology,What is the process by which organisms adapt over generations called?,Evolution
+175,Biology,Who proposed the theory of evolution by natural selection?,Charles Darwin
+176,Biology,What gas do humans exhale?,Carbon dioxide
+177,Biology,What is the term for animals that eat only plants?,Herbivores
+178,Biology,What is the term for animals that eat only meat?,Carnivores
+179,Biology,What is the term for animals that eat both plants and meat?,Omnivores
+180,Biology,What organ pumps blood in insects (open system)?,Heart (dorsal tube)
+181,Biology,What is the outer layer of skin called?,Epidermis
+182,Biology,What is breathing in oxygen and releasing carbon dioxide called?,Respiration
+183,Biology,What are organisms that make their own food called?,Autotrophs
+184,Biology,What are organisms that depend on others for food called?,Heterotrophs
+185,Biology,What is the largest mammal in the world?,Blue whale
+186,Biology,What is the fastest land animal?,Cheetah
+187,Biology,What is the tallest animal in the world?,Giraffe
+188,Biology,What blood type is known as the universal donor?,O negative
+189,Biology,What blood type is known as the universal recipient?,AB positive
+190,Biology,What part of the plant conducts photosynthesis mainly?,Leaves
+191,Biology,What are plant reproductive structures called?,Flowers
+192,Biology,What is the study of fungi called?,Mycology
+193,Biology,What is the study of insects called?,Entomology
+194,Biology,What is the study of birds called?,Ornithology
+195,Biology,What vitamin is produced when skin is exposed to sunlight?,Vitamin D
+196,Biology,What deficiency disease is caused by lack of Vitamin C?,Scurvy
+197,Biology,What is normal human body temperature (Fahrenheit)?,98.6°F
+198,Biology,What is the average heartbeats per minute in a healthy adult?,60–100
+199,Biology,What are animals active mainly at night called?,Nocturnal
+200,Biology,What organ is primarily responsible for detoxifying the blood?,Liver
+201,World History,In which year did World War II end?,1945
+202,World History,In which year did World War I begin?,1914
+203,World History,Who was the first President of the United States?,George Washington
+204,World History,Who was US President during the Civil War?,Abraham Lincoln
+205,World History,In which year did the Berlin Wall fall?,1989
+206,World History,Who led the Bolshevik Revolution in Russia?,Vladimir Lenin
+207,World History,In which year did the French Revolution begin?,1789
+208,World History,Who was the first Emperor of Rome?,Augustus
+209,World History,Who discovered America in 1492 (European voyage)?,Christopher Columbus
+210,World History,In which year did the Titanic sink?,1912
+211,World History,Who was the leader of Nazi Germany during WWII?,Adolf Hitler
+212,World History,In which year did the atomic bomb fall on Hiroshima?,1945
+213,World History,Who was Queen of England during the Spanish Armada defeat?,Elizabeth I
+214,World History,In which century did the Renaissance begin?,14th century
+215,World History,Who was the first man to walk on the Moon?,Neil Armstrong
+216,World History,In which year did the Moon landing occur?,1969
+217,World History,Who was British Prime Minister during most of WWII?,Winston Churchill
+218,World History,What wall divided East and West Germany during Cold War?,The Berlin Wall
+219,World History,Which empire was ruled by Julius Caesar?,The Roman Empire
+220,World History,"Who was assassinated in Sarajevo in 1914, triggering WWI?",Archduke Franz Ferdinand
+221,World History,In which year did apartheid officially end in South Africa?,1994
+222,World History,Who was the first Black President of South Africa?,Nelson Mandela
+223,World History,"What ancient wonder was located in Giza, Egypt?",The Great Pyramid of Giza
+224,World History,Who built the Great Wall of China?,Qin Shi Huang (later dynasties expanded it)
+225,World History,In which year did the US declare independence?,1776
+226,World History,Who wrote the US Declaration of Independence?,Thomas Jefferson
+227,World History,What treaty ended World War I?,The Treaty of Versailles
+228,World History,In which year did the Cold War end?,1991
+229,World History,What ship carried the Pilgrims to America in 1620?,The Mayflower
+230,World History,Who was the last Tsar of Russia?,Nicholas II
+231,World History,In which year did China become a communist state?,1949
+232,World History,Who founded the Mongol Empire?,Genghis Khan
+233,World History,What ancient civilization built Machu Picchu?,The Inca civilization
+234,World History,What period of scientific advancement occurred in 16th-17th century Europe?,The Scientific Revolution
+235,World History,Who was the Egyptian queen allied with Julius Caesar and Mark Antony?,Cleopatra
+236,World History,In which year did the Suez Canal open?,1869
+237,World History,What 480 BC sea battle did Greeks defeat Persians in?,Battle of Salamis
+238,World History,Who was the first Chancellor of unified Germany?,Otto von Bismarck
+239,World History,In which year was the United Nations founded?,1945
+240,World History,What trade route connected China to Europe?,The Silk Road
+241,World History,Who was leader of Cuba during the Cuban Missile Crisis?,Fidel Castro
+242,World History,In which year did the Chernobyl nuclear disaster occur?,1986
+243,World History,Who was the first female Prime Minister of the UK?,Margaret Thatcher
+244,World History,What ancient Greek city-state was known for military discipline?,Sparta
+245,World History,In which year did the Wright brothers make their first flight?,1903
+246,World History,Who painted the ceiling of the Sistine Chapel?,Michelangelo
+247,World History,What pandemic struck the world in 1918?,Spanish Flu
+248,World History,In which year was the European Economic Community formed?,1957
+249,World History,Who was the Macedonian king who created a vast empire by age 30?,Alexander the Great
+250,World History,In which year did the Berlin Airlift take place?,1948-1949
+251,Ancient History,Which river valley civilization included Mohenjo-daro?,The Indus Valley Civilization
+252,Ancient History,Which ancient civilization built the pyramids of Giza?,Ancient Egyptians
+253,Ancient History,Which ancient civilization credited with inventing democracy?,Ancient Greece (Athens)
+254,Ancient History,Which river was central to ancient Egyptian civilization?,The Nile
+255,Ancient History,Which ancient civilization developed cuneiform writing?,The Sumerians
+256,Ancient History,Where was ancient Mesopotamia located?,Between the Tigris and Euphrates rivers
+257,Ancient History,Who was the Egyptian pharaoh known for the golden death mask?,Tutankhamun
+258,Ancient History,Which ancient wonder was located in Alexandria?,The Lighthouse of Alexandria
+259,Ancient History,Which ancient civilization built Machu Picchu?,The Inca civilization
+260,Ancient History,Which civilization is credited with earliest writing system?,The Sumerians (cuneiform)
+261,Ancient History,What ancient Greek philosopher taught Alexander the Great?,Aristotle
+262,Ancient History,Who was Socrates' most famous student?,Plato
+263,Ancient History,What ancient structure in England is an astronomical monument?,Stonehenge
+264,Ancient History,Which empire was ruled from Constantinople after Rome fell?,The Byzantine Empire
+265,Ancient History,Which ancient Indian empire was founded by Chandragupta Maurya?,The Maurya Empire
+266,Ancient History,Who was the Mauryan emperor famous for adopting Buddhism?,Ashoka
+267,Ancient History,What was the capital of the Gupta Empire?,Pataliputra
+268,Ancient History,Which script was used to decode Egyptian hieroglyphs?,The Rosetta Stone
+269,Ancient History,What was the ancient Chinese philosophy founded by Confucius?,Confucianism
+270,Ancient History,Which dynasty built the Terracotta Army in China?,The Qin Dynasty
+271,Ancient History,Who was the first emperor to unify China?,Qin Shi Huang
+272,Ancient History,What trade route linked China to the West across Asia?,The Silk Road
+273,Ancient History,Which civilization invented the wheel first?,Ancient Mesopotamians
+274,Ancient History,What was the ancient Roman assembly of senators called?,The Roman Senate
+275,Ancient History,Which civilization built drainage systems in Mohenjo-daro?,The Indus Valley Civilization
+276,Ancient History,Who was the founder of the Persian Empire?,Cyrus the Great
+277,Ancient History,What god were ancient Olympic Games held in honor of?,Zeus
+278,Ancient History,In which country were the original Olympic Games held?,Greece
+279,Ancient History,What famous library was located in ancient Egypt?,The Library of Alexandria
+280,Ancient History,Which civilization built the city of Petra?,The Nabataeans
+281,Ancient History,Which Indian dynasty patronized Ajanta cave art?,Gupta-era patronage
+282,Ancient History,Who was the Han dynasty diplomat and Silk Road explorer?,Zhang Qian
+283,Ancient History,"Which civilization worshipped Ra, Osiris, and Isis?",Ancient Egyptians
+284,Ancient History,What ancient Greek epic poem by Homer describes Trojan War?,The Iliad
+285,Ancient History,What was Homer's other famous epic poem?,The Odyssey
+286,Ancient History,Which civilization developed the Code of Hammurabi?,The Babylonians
+287,Ancient History,What was the ancient legal code of Babylon?,Code of Hammurabi
+288,Ancient History,Which ancient Indian text is considered one of the oldest scriptures?,The Rigveda
+289,Ancient History,Who founded Buddhism?,Siddhartha Gautama (the Buddha)
+290,Ancient History,Who organized and revived Jainism teachings?,Mahavira
+291,Ancient History,Which ancient African kingdom was ruled by Mansa Musa?,The Mali Empire
+292,Ancient History,What ancient Greek city-state sent 300 Spartans to Thermopylae?,Sparta
+293,Ancient History,Which sea served as center of ancient trade?,The Mediterranean Sea
+294,Ancient History,What was the ancient Roman road network used for?,Military movement and trade
+295,Ancient History,Which civilization is credited with inventing paper?,Ancient China
+296,Ancient History,Who invented movable type printing in China first?,Bi Sheng
+297,Ancient History,Who invented the European printing press with movable type?,Johannes Gutenberg
+298,Ancient History,What underground tomb complex was built for Qin Shi Huang?,The Terracotta Army mausoleum
+299,Ancient History,Which civilization built the city of Angkor Wat?,The Khmer Empire
+300,Ancient History,In which modern country is Angkor Wat located?,Cambodia
+301,Sports,How many players are in a cricket team?,11
+302,Sports,How many players on a football (soccer) team on the field?,11
+303,Sports,How many players on a basketball court per team?,5
+304,Sports,In which country did cricket originate?,England
+305,Sports,How many rings are on the Olympic flag?,5
+306,Sports,In which city were the first modern Olympic Games held?,Athens
+307,Sports,In which year were the first modern Olympic Games held?,1896
+308,Sports,How often are the Summer Olympic Games held?,Every 4 years
+309,Sports,What is the national sport of Japan?,Sumo wrestling
+310,Sports,What sport is played at Wimbledon?,Tennis
+311,Sports,How many players in a volleyball team on court?,6
+312,Sports,What is the maximum score with three darts in one throw?,180
+313,Sports,"In golf, what is one under par called?",Birdie
+314,Sports,"In golf, what is two under par called?",Eagle
+315,Sports,What trophy is awarded to FIFA World Cup winner?,The FIFA World Cup Trophy
+316,Sports,In which country was the first FIFA World Cup held?,Uruguay
+317,Sports,In which year was the first FIFA World Cup held?,1930
+318,Sports,How many players in a rugby union team on field?,15
+319,Sports,What is zero score in tennis called?,Love
+320,Sports,How many periods are in an ice hockey game?,3
+321,Sports,What is maximum break in snooker?,147
+322,Sports,How many rounds in a professional boxing championship bout?,12
+323,Sports,"What sport uses terms birdie, eagle, and bogey?",Golf
+324,Sports,In which sport would you perform a slam dunk?,Basketball
+325,Sports,What is three consecutive strikes in bowling called?,Turkey
+326,Sports,How many players on a baseball team on field?,9
+327,Sports,What is official national sport of India?,Field Hockey
+328,Sports,Where was modern badminton developed?,England
+329,Sports,How many Grand Slam tennis tournaments in a year?,4
+330,Sports,Name the 4 Grand Slam tennis tournaments.,"Australian Open, French Open, Wimbledon, US Open"
+331,Sports,Which country won the most FIFA World Cups?,Brazil
+332,Sports,Who is known as 'The Greatest' in boxing?,Muhammad Ali
+333,Sports,What is diameter of a basketball hoop in inches?,18 inches
+334,Sports,"In cricket, what is zero runs score called?",Duck
+335,Sports,What is 3 wickets in 3 consecutive balls called?,Hat-trick
+336,Sports,What is a perfect score in ten-pin bowling?,300
+337,Sports,Which sport/game uses the term checkmate?,Chess
+338,Sports,How many holes in a standard round of golf?,18
+339,Sports,In which sport is the Ashes contested?,Cricket
+340,Sports,Max number of clubs a golfer can carry in a bag?,14
+341,Sports,What is 100 runs score in cricket called?,Century
+342,Sports,In which sport do players use a shuttlecock?,Badminton
+343,Sports,Length of a marathon in kilometers?,42.195 km
+344,Sports,"What sport is played at Lord's, London?",Cricket
+345,Sports,Which country hosted the 2016 Summer Olympics?,Brazil
+346,Sports,Which country hosted the 2020 (in 2021) Summer Olympics?,Japan
+347,Sports,What is winning all 4 Grand Slams in a year called?,Calendar Grand Slam
+348,Sports,"In cricket, what does LBW stand for?",Leg Before Wicket
+349,Sports,How many players per team in American football?,11
+350,Sports,Which country invented table tennis?,England
+351,Cricket,Who is known as the 'God of Cricket' in India?,Sachin Tendulkar
+352,Cricket,How many runs make a century in cricket?,100
+353,Cricket,Who scored the most international centuries in cricket?,Sachin Tendulkar
+354,Cricket,In which year did India win its first Cricket World Cup?,1983
+355,Cricket,Who captained India to its 1983 World Cup win?,Kapil Dev
+356,Cricket,In which year did India win its second Cricket World Cup?,2011
+357,Cricket,Who captained India in the 2011 Cricket World Cup win?,Mahendra Singh Dhoni
+358,Cricket,What is 3 wickets in 3 consecutive deliveries called?,Hat-trick
+359,Cricket,Max overs in a One Day International (ODI) innings?,50
+360,Cricket,How many overs in a T20 innings?,20
+361,Cricket,What is an illegal delivery where batsman can't be out bowled?,No ball
+362,Cricket,Who holds record for fastest ODI century?,AB de Villiers
+363,Cricket,Which country won the most Cricket World Cups?,Australia
+364,Cricket,How many players on field for each team in cricket?,11
+365,Cricket,What is a batsman out for 0 runs called?,Duck
+366,Cricket,Shape of cricket bat's striking surface?,Flat on one side
+367,Cricket,Wooden stumps at each end of pitch called?,Wickets
+368,Cricket,How many stumps make up a wicket?,3
+369,Cricket,Player standing behind stumps to catch balls?,Wicketkeeper
+370,Cricket,Leading wicket-taker in Test cricket history?,Muttiah Muralitharan
+371,Cricket,In which country is Melbourne Cricket Ground (MCG)?,Australia
+372,Cricket,Highest individual Test score and who scored it?,"400 not out, Brian Lara"
+373,Cricket,Trophy contested between India and Australia in Tests?,Border-Gavaskar Trophy
+374,Cricket,Dismissal when bowler hits stumps directly?,Bowled
+375,Cricket,Fielding dismissal of catching ball before it bounces?,Catch
+376,Cricket,Test match ending without result due to time/weather?,Draw
+377,Cricket,How many teams in IPL 2023 season?,10
+378,Cricket,First cricketer to score double century in ODI?,Sachin Tendulkar
+379,Cricket,What does IPL stand for?,Indian Premier League
+380,Cricket,In which year was IPL founded?,2008
+381,Cricket,All-time leading run-scorer in IPL history?,Virat Kohli
+382,Cricket,Pitch area between two sets of stumps length?,22 yards
+383,Cricket,Length of a cricket pitch?,22 yards
+384,Cricket,First captain to lift T20 World Cup for India in 2007?,Mahendra Singh Dhoni
+385,Cricket,In which year did India win first T20 World Cup?,2007
+386,Cricket,Bowler's 6 consecutive legal deliveries called?,Over
+387,Cricket,Fielders next to wicketkeeper called?,Slips
+388,Cricket,Hitting ball over boundary without touching ground?,Six
+389,Cricket,Hitting ball to boundary along the ground?,Four
+390,Cricket,Cricketer called 'Little Master' in India?,Sunil Gavaskar and Sachin Tendulkar
+391,Cricket,Fast 20-over cricket format introduced mid-2000s?,Twenty20 (T20)
+392,Cricket,First bowler to take 800 Test wickets?,Muttiah Muralitharan
+393,Cricket,Delivery outside batsman's reach called?,Wide
+394,Cricket,Indian cricketer known as 'Captain Cool'?,Mahendra Singh Dhoni
+395,Cricket,In which city is Wankhede Stadium located?,Mumbai
+396,Cricket,In which city is Eden Gardens stadium located?,Kolkata
+397,Cricket,Traditional 5-day international cricket format?,Test cricket
+398,Cricket,Official team ranking system in international cricket?,ICC Rankings
+399,Cricket,First player given out by 3rd umpire TV replay?,Sachin Tendulkar (1992)
+400,Cricket,Governing body of international cricket?,International Cricket Council (ICC)
+401,Literature,Who wrote Romeo and Juliet?,William Shakespeare
+402,Literature,Who wrote Pride and Prejudice?,Jane Austen
+403,Literature,Who wrote 1984?,George Orwell
+404,Literature,Who wrote To Kill a Mockingbird?,Harper Lee
+405,Literature,Who wrote The Great Gatsby?,F. Scott Fitzgerald
+406,Literature,Who wrote War and Peace?,Leo Tolstoy
+407,Literature,Who wrote Crime and Punishment?,Fyodor Dostoevsky
+408,Literature,Who wrote Sherlock Holmes stories?,Arthur Conan Doyle
+409,Literature,Who wrote Harry Potter series?,J.K. Rowling
+410,Literature,Who wrote The Lord of the Rings?,J.R.R. Tolkien
+411,Literature,Who wrote Indian epic Ramayana?,Sage Valmiki
+412,Literature,Who wrote Indian epic Mahabharata?,Sage Vyasa
+413,Literature,Who wrote Gitanjali (Nobel Prize winner)?,Rabindranath Tagore
+414,Literature,Who wrote Gulliver's Travels?,Jonathan Swift
+415,Literature,Who wrote Hamlet?,William Shakespeare
+416,Literature,Who wrote Animal Farm?,George Orwell
+417,Literature,Who wrote A Tale of Two Cities?,Charles Dickens
+418,Literature,Who wrote Oliver Twist?,Charles Dickens
+419,Literature,Who wrote Moby-Dick?,Herman Melville
+420,Literature,Who wrote The Odyssey?,Homer
+421,Literature,Who wrote Don Quixote?,Miguel de Cervantes
+422,Literature,Who wrote Alice's Adventures in Wonderland?,Lewis Carroll
+423,Literature,Who wrote Frankenstein?,Mary Shelley
+424,Literature,Who wrote Dracula?,Bram Stoker
+425,Literature,Who wrote Chronicles of Narnia?,C.S. Lewis
+426,Literature,Who wrote The Old Man and the Sea?,Ernest Hemingway
+427,Literature,Which author wrote Midnight's Children?,Salman Rushdie
+428,Literature,Who wrote The Kite Runner?,Khaled Hosseini
+429,Literature,Who wrote The Diary of a Young Girl?,Anne Frank
+430,Literature,Who wrote The Catcher in the Rye?,J.D. Salinger
+431,Literature,Who wrote Wuthering Heights?,Emily Brontë
+432,Literature,Who wrote Jane Eyre?,Charlotte Brontë
+433,Literature,National poet of India who wrote national anthem?,Rabindranath Tagore
+434,Literature,Who wrote national song Vande Mataram?,Bankim Chandra Chattopadhyay
+435,Literature,Who wrote The Divine Comedy?,Dante Alighieri
+436,Literature,Who wrote Paradise Lost?,John Milton
+437,Literature,Who wrote The Canterbury Tales?,Geoffrey Chaucer
+438,Literature,Which author wrote Anna Karenina?,Leo Tolstoy
+439,Literature,Who wrote The Little Prince?,Antoine de Saint-Exupéry
+440,Literature,Who wrote One Hundred Years of Solitude?,Gabriel García Márquez
+441,Literature,Who wrote Life of Pi?,Yann Martel
+442,Literature,Author of The God of Small Things?,Arundhati Roy
+443,Literature,Who wrote A Suitable Boy?,Vikram Seth
+444,Literature,Author of Malgudi Days stories?,R.K. Narayan
+445,Literature,Who wrote Discovery of India?,Jawaharlal Nehru
+446,Literature,Who wrote My Experiments with Truth?,Mahatma Gandhi
+447,Literature,First Indian to win Nobel Prize in Literature?,Rabindranath Tagore
+448,Literature,In which year did Rabindranath Tagore win Nobel Prize?,1913
+449,Literature,Who wrote Panchatantra ancient fables?,Vishnu Sharma
+450,Literature,Who wrote play Macbeth?,William Shakespeare
+451,Movies & Entertainment,Film that won first Academy Award for Best Picture?,Wings (1927/28)
+452,Movies & Entertainment,Who directed Jaws?,Steven Spielberg
+453,Movies & Entertainment,Who created Star Wars original trilogy?,George Lucas
+454,Movies & Entertainment,Who played Jack Dawson in Titanic?,Leonardo DiCaprio
+455,Movies & Entertainment,Who directed Titanic?,James Cameron
+456,Movies & Entertainment,Father of Indian cinema?,Dadasaheb Phalke
+457,Movies & Entertainment,First full-length Indian feature film?,Raja Harishchandra (1913)
+458,Movies & Entertainment,Actor who played Iron Man in MCU?,Robert Downey Jr.
+459,Movies & Entertainment,Who directed The Godfather?,Francis Ford Coppola
+460,Movies & Entertainment,Studio behind Mission Impossible starring Tom Cruise?,Paramount Pictures
+461,Movies & Entertainment,Who composed music for Slumdog Millionaire?,A.R. Rahman
+462,Movies & Entertainment,Year Slumdog Millionaire won Best Picture Oscar?,2009
+463,Movies & Entertainment,Who directed Slumdog Millionaire?,Danny Boyle
+464,Movies & Entertainment,Who is known as King of Bollywood?,Shah Rukh Khan
+465,Movies & Entertainment,Actress who starred in classic Mother India?,Nargis
+466,Movies & Entertainment,Who directed Sholay (1975)?,Ramesh Sippy
+467,Movies & Entertainment,Animation studio that created Toy Story?,Pixar
+468,Movies & Entertainment,Who voiced Shrek in animated film series?,Mike Myers
+469,Movies & Entertainment,Actor who played Batman in The Dark Knight?,Christian Bale
+470,Movies & Entertainment,Who directed The Dark Knight?,Christopher Nolan
+471,Movies & Entertainment,Film franchise featuring secret agent James Bond?,James Bond franchise
+472,Movies & Entertainment,First actor to play James Bond in film?,Sean Connery
+473,Movies & Entertainment,Indian song from RRR that won Oscar in 2023?,Naatu Naatu
+474,Movies & Entertainment,Who directed RRR?,S.S. Rajamouli
+475,Movies & Entertainment,Actor known as Baahubali star?,Prabhas
+476,Movies & Entertainment,Who directed Baahubali film series?,S.S. Rajamouli
+477,Movies & Entertainment,Streaming platform for Stranger Things?,Netflix
+478,Movies & Entertainment,Who played Harry Potter in film series?,Daniel Radcliffe
+479,Movies & Entertainment,Actor who played Joker in The Dark Knight?,Heath Ledger
+480,Movies & Entertainment,Highest-grossing film of all time?,Avatar (2009)
+481,Movies & Entertainment,Who directed Avatar?,James Cameron
+482,Movies & Entertainment,Actress who played Hermione Granger?,Emma Watson
+483,Movies & Entertainment,Indian music composer who won Oscar for Jai Ho?,A.R. Rahman
+484,Movies & Entertainment,Actor known as 'Big B' of Indian cinema?,Amitabh Bachchan
+485,Movies & Entertainment,Film series featuring Rocky Balboa?,Rocky franchise
+486,Movies & Entertainment,Who played Forrest Gump?,Tom Hanks
+487,Movies & Entertainment,Who directed Forrest Gump?,Robert Zemeckis
+488,Movies & Entertainment,Highest honor in American cinema?,The Academy Award (Oscar)
+489,Movies & Entertainment,Name of golden statuette awarded at Oscars?,Oscar
+490,Movies & Entertainment,Oldest film festival in Asia held in India?,International Film Festival of India (IFFI)
+491,Movies & Entertainment,Who directed 3 Idiots?,Rajkumar Hirani
+492,Movies & Entertainment,Actor who played lead in 3 Idiots?,Aamir Khan
+493,Movies & Entertainment,Actor known as Mr. Perfectionist in Bollywood?,Aamir Khan
+494,Movies & Entertainment,Iconic actress of Mother India?,Nargis
+495,Movies & Entertainment,Who directed Lagaan?,Ashutosh Gowariker
+496,Movies & Entertainment,India Oscar entry film in 2001 starring Aamir Khan?,Lagaan
+497,Movies & Entertainment,Streaming service for The Crown?,Netflix
+498,Movies & Entertainment,Lead actor in The Matrix?,Keanu Reeves
+499,Movies & Entertainment,Who directed The Matrix?,The Wachowskis
+500,Movies & Entertainment,Indian actor called Thalaivar by fans?,Rajinikanth
+501,Music,Who is known as King of Pop?,Michael Jackson
+502,Music,Who is known as King of Rock and Roll?,Elvis Presley
+503,Music,Band that performed Bohemian Rhapsody?,Queen
+504,Music,Lead singer of Queen?,Freddie Mercury
+505,Music,Composer who wrote Ninth Symphony while deaf?,Ludwig van Beethoven
+506,Music,Who composed The Four Seasons?,Antonio Vivaldi
+507,Music,Indian composer who won Oscar for Jai Ho?,A.R. Rahman
+508,Music,Who is known as Nightingale of India?,Lata Mangeshkar
+509,Music,Instrument Ravi Shankar is famous for playing?,Sitar
+510,Music,British band famous for Abbey Road album?,The Beatles
+511,Music,Lead singer/songwriter of The Beatles with Paul McCartney?,John Lennon
+512,Music,Pop star known as Queen of Pop?,Madonna
+513,Music,Composer of The Marriage of Figaro?,Wolfgang Amadeus Mozart
+514,Music,North Indian classical vocal tradition?,Hindustani classical music
+515,Music,South Indian classical vocal tradition?,Carnatic classical music
+516,Music,What is a raga in Indian music?,A melodic framework for improvisation
+517,Music,What type of instrument is a tabla?,A pair of hand drums
+518,Music,Singer famous for Thriller album?,Michael Jackson
+519,Music,Artist who released 21 album featuring Someone Like You?,Adele
+520,Music,Who composed Jana Gana Mana?,Rabindranath Tagore
+521,Music,Who composed Vande Mataram?,Bankim Chandra Chattopadhyay
+522,Music,Genre of music originated in New Orleans?,Jazz
+523,Music,Genre of music Bob Marley is famous for?,Reggae
+524,Music,Artist known as 'The Boss' in rock music?,Bruce Springsteen
+525,Music,Band that released Dark Side of the Moon?,Pink Floyd
+526,Music,Deaf classical composer who created 9th Symphony?,Ludwig van Beethoven
+527,Music,Instrument with 88 black and white keys?,Piano
+528,Music,Group of singers performing together?,Choir
+529,Music,Instrument family of violin?,String instruments
+530,Music,Instrument family of trumpet?,Brass instruments
+531,Music,Indian string instrument played by Ravi Shankar?,Sitar
+532,Music,Indian playback singer with record thousands of songs?,Lata Mangeshkar
+533,Music,Country of origin for flamenco music?,Spain
+534,Music,Music genre featuring rapping vocals?,Hip hop
+535,Music,Artist known as Material Girl?,Madonna
+536,Music,Beatles member known as quiet Beatle?,George Harrison
+537,Music,Orchestral composition without vocals?,Symphony
+538,Music,What instrument does a sitarist play?,Sitar
+539,Music,Award ceremony honoring music industry?,The Grammy Awards
+540,Music,Music director for Dilwale Dulhania Le Jayenge?,Jatin-Lalit
+541,Music,Speed at which music is played?,Tempo
+542,Music,7 notes in Western music?,"Do, Re, Mi, Fa, Sol, La, Ti"
+543,Music,7 notes (swaras) in Indian classical music?,"Sa, Re, Ga, Ma, Pa, Dha, Ni"
+544,Music,Artist who recorded Imagine?,John Lennon
+545,Music,Birthplace country of opera?,Italy
+546,Music,Instrument known as king of instruments?,The organ
+547,Music,Group of musicians playing together?,Band or ensemble
+548,Music,"Indian singer who recorded 40,000+ songs in multi-languages?",S.P. Balasubrahmanyam
+549,Music,Singing without instruments?,A cappella
+550,Music,Famous 1969 music festival in New York?,Woodstock
+551,Technology & Computers,Father of computers?,Charles Babbage
+552,Technology & Computers,Co-founded Microsoft with Bill Gates?,Paul Allen
+553,Technology & Computers,Founded Apple Inc?,"Steve Jobs, Steve Wozniak, Ronald Wayne"
+554,Technology & Computers,What does CPU stand for?,Central Processing Unit
+555,Technology & Computers,What does RAM stand for?,Random Access Memory
+556,Technology & Computers,What does HTML stand for?,HyperText Markup Language
+557,Technology & Computers,What does URL stand for?,Uniform Resource Locator
+558,Technology & Computers,What does WWW stand for?,World Wide Web
+559,Technology & Computers,Invinted World Wide Web?,Tim Berners-Lee
+560,Technology & Computers,Company that developed Android OS?,Google
+561,Technology & Computers,Company that developed iOS?,Apple
+562,Technology & Computers,What does USB stand for?,Universal Serial Bus
+563,Technology & Computers,Programming language created by Guido van Rossum?,Python
+564,Technology & Computers,What does AI stand for?,Artificial Intelligence
+565,Technology & Computers,Company that created ChatGPT?,OpenAI
+566,Technology & Computers,Company that created Claude AI?,Anthropic
+567,Technology & Computers,Who founded Amazon?,Jeff Bezos
+568,Technology & Computers,Who founded SpaceX and Tesla?,Elon Musk
+569,Technology & Computers,What does GPU stand for?,Graphics Processing Unit
+570,Technology & Computers,What does PDF stand for?,Portable Document Format
+571,Technology & Computers,First widely used web browser?,Mosaic
+572,Technology & Computers,Parent company of Google?,Alphabet Inc.
+573,Technology & Computers,What does IP stand for in IP address?,Internet Protocol
+574,Technology & Computers,Malicious software term?,Malware
+575,Technology & Computers,What does Wi-Fi refer to?,Wireless Fidelity
+576,Technology & Computers,Who founded Facebook (Meta)?,Mark Zuckerberg
+577,Technology & Computers,What does SQL stand for?,Structured Query Language
+578,Technology & Computers,Binary number system base?,Base 2 (0s and 1s)
+579,Technology & Computers,What does OS stand for?,Operating System
+580,Technology & Computers,Global network of computers?,The Internet
+581,Technology & Computers,Company that created Windows OS?,Microsoft
+582,Technology & Computers,Process of converting source code to executable?,Compiling
+583,Technology & Computers,What does ATM stand for (banking)?,Automated Teller Machine
+584,Technology & Computers,Program mimicking human conversation?,Chatbot
+585,Technology & Computers,Delivery of computing services over internet?,Cloud computing
+586,Technology & Computers,Designer of Analytical Engine mechanical computer?,Charles Babbage
+587,Technology & Computers,First computer programmer in history?,Ada Lovelace
+588,Technology & Computers,Short-range wireless communication tech?,Bluetooth
+589,Technology & Computers,What does VR stand for?,Virtual Reality
+590,Technology & Computers,Storing data online vs local hardware?,Cloud storage
+591,Technology & Computers,Step-by-step procedure for solving a problem?,Algorithm
+592,Technology & Computers,Self-replicating malicious program?,Computer virus
+593,Technology & Computers,Co-founder of Twitter?,Jack Dorsey
+594,Technology & Computers,Protecting digital systems from attacks?,Cybersecurity
+595,Technology & Computers,Data transmission capacity measured in bits/sec?,Bandwidth
+596,Technology & Computers,What does LAN stand for?,Local Area Network
+597,Technology & Computers,What does GPS stand for?,Global Positioning System
+598,Technology & Computers,Google's AI model suite?,Gemini
+599,Technology & Computers,Unique network identifier for devices?,IP address
+600,Technology & Computers,Subset of AI focusing on learning from data?,Machine learning
+601,Space & Astronomy,Closest planet to the Sun?,Mercury
+602,Space & Astronomy,Largest planet in solar system?,Jupiter
+603,Space & Astronomy,Smallest planet in solar system?,Mercury
+604,Space & Astronomy,Planet known as Red Planet?,Mars
+605,Space & Astronomy,Planet with most prominent rings?,Saturn
+606,Space & Astronomy,How many planets in solar system?,8
+607,Space & Astronomy,Former 9th planet reclassified as dwarf planet?,Pluto
+608,Space & Astronomy,Closest star to Earth after Sun?,Proxima Centauri
+609,Space & Astronomy,Name of our home galaxy?,The Milky Way
+610,Space & Astronomy,First person to walk on the Moon?,Neil Armstrong
+611,Space & Astronomy,Year of first Moon landing?,1969
+612,Space & Astronomy,Spacecraft of first Moon landing?,Apollo 11
+613,Space & Astronomy,First woman in space?,Valentina Tereshkova
+614,Space & Astronomy,First Indian in space?,Rakesh Sharma
+615,Space & Astronomy,India's space research agency?,ISRO (Indian Space Research Organisation)
+616,Space & Astronomy,Year Chandrayaan-3 landed on Moon's south pole?,2023
+617,Space & Astronomy,Collection of stars bound by gravity?,Galaxy
+618,Space & Astronomy,Closest major galaxy to Milky Way?,Andromeda Galaxy
+619,Space & Astronomy,What is a shooting star actually?,A meteor burning in atmosphere
+620,Space & Astronomy,Asteroid belt located between which planets?,Mars and Jupiter
+621,Space & Astronomy,Moon passing between Sun and Earth causes?,Solar eclipse
+622,Space & Astronomy,Earth passing between Sun and Moon causes?,Lunar eclipse
+623,Space & Astronomy,Hottest planet in solar system?,Venus
+624,Space & Astronomy,Coldest planet in solar system?,Uranus
+625,Space & Astronomy,Planet with famous Great Red Spot storm?,Jupiter
+626,Space & Astronomy,How long does light from Sun take to reach Earth?,8 minutes 20 seconds
+627,Space & Astronomy,Distance light travels in one year?,Light-year
+628,Space & Astronomy,Unit of distance equal to 3.26 light-years?,Parsec
+629,Space & Astronomy,Region of space with gravity so strong light cannot escape?,Black hole
+630,Space & Astronomy,Theoretical boundary around black hole?,Event horizon
+631,Space & Astronomy,Explosion of a dying star?,Supernova
+632,Space & Astronomy,Dense stellar core remaining after supernova?,Neutron star or Pulsar
+633,Space & Astronomy,Space telescope launched in 1990?,Hubble Space Telescope
+634,Space & Astronomy,Space telescope launched in 2021 as Hubble successor?,James Webb Space Telescope
+635,Space & Astronomy,Largest moon of Saturn?,Titan
+636,Space & Astronomy,Largest moon of Jupiter?,Ganymede
+637,Space & Astronomy,Largest moon in solar system?,Ganymede
+638,Space & Astronomy,Only moon in solar system with thick atmosphere?,Titan
+639,Space & Astronomy,Moon of Jupiter with ice surface and ocean underneath?,Europa
+640,Space & Astronomy,Name of NASA's Mars rover landed in 2021?,Perseverance
+641,Space & Astronomy,Name of first artificial satellite launched in 1957?,Sputnik 1
+642,Space & Astronomy,Country that launched Sputnik 1?,Soviet Union (USSR)
+643,Space & Astronomy,First human in space?,Yuri Gagarin
+644,Space & Astronomy,Year Yuri Gagarin went to space?,1961
+645,Space & Astronomy,Name of US space agency?,NASA
+646,Space & Astronomy,International space laboratory orbiting Earth?,International Space Station (ISS)
+647,Space & Astronomy,Comet visible from Earth every 75-76 years?,Halley's Comet
+648,Space & Astronomy,Next expected appearance year for Halley's Comet?,2061
+649,Space & Astronomy,Shape of planetary orbits around Sun?,Ellipse (Elliptical)
+650,Space & Astronomy,Scientist who formulated 3 laws of planetary motion?,Johannes Kepler
